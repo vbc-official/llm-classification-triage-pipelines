@@ -1,0 +1,17 @@
+{
+  "name": "llm-classification-triage-pipelines",
+  "displayName": "High-Accuracy Ticket Classification and Routing Pipelines (Pipeline phân loại và điều phối Ticket độ chính xác cao)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/llm-classification-triage-pipelines",
+  "homepage": "https://github.com/vbc-official",
+  "description": "High-Accuracy Ticket Classification and Routing Pipelines | Pipeline phân loại và điều phối Ticket độ chính xác cao - Xây dựng pipeline phân loại và phân luồng bằng LLM chính xác",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply llm-classification-triage-pipelines (Pipeline phân loại và điều phối Ticket độ chính xác cao) to my current task",
+    "Validate inputs and checklist for llm-classification-triage-pipelines"
+  ]
+}
